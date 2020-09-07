@@ -70,7 +70,10 @@ public void xxx(WebSocketSession session,
 
 @Data
 public class xxxVO {
+    @Size(min = 4, max = 6, message = "长度不可小于4, 大于6")
+    @NotBlank(message = "arg0不可为空")
     private String arg0;
+    @NotNull(message = "arg1不可为空")
     private Long arg1;
 }
 ```
