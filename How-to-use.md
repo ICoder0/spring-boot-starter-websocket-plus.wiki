@@ -24,7 +24,11 @@
 })
 ```
 
-定义ws方法时, 除了声明@WebsocketMethodMapping匹配表达式. 还需要注意返参类型, 必须是WsOutboundBeanSpecification接口实现类.
+定义ws方法时, 除了声明@WebsocketMethodMapping匹配表达式. 还需要注意返参类型, 必须是WsOutboundBeanSpecification接口实现类或者Void类型.
+
+如果返回void类型, 需要用户手动下发下行数据.
+
+`spring-boot-starter-websocket-plus`默认提供`WebsocketMessageEmitter`工具类`#emit`,`#emitIgnore`方法用于下发数据.
 
 `spring-boot-starter-websocket-plus`默认提供`WsOutboundBean`实现, 如有需求想自定义实现类, 参见后续章节说明.
 
