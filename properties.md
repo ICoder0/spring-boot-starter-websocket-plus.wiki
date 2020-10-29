@@ -22,7 +22,7 @@ websocket-plus:
 
 如果对消息序号, 业务参数, 函数枚举字段名有改动.
 
-需要在配置参数中修改payloadParamsDecodeName, payloadFunctionCodeDecodeName, payloadSequenceDecodeName字段值.
+需要在配置参数中修改payloadParamsDecodeName, payloadTopicDecodeName, payloadSequenceDecodeName字段值.
 
 inboundSpecification和outboundSpecification, 用于定义上/下行数据规范校验时异常输出的提示文案.
 
