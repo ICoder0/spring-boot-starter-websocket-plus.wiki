@@ -7,14 +7,14 @@ public class DefaultWebsocketMessageCustomizer implements WebsocketMessageCustom
 
     @Override
     public void customize(WebSocketSession session, WebSocketMessage<?> message) {
-        final String payloadFunctionCodeDecodeName  = WebsocketPlusProperties.payloadFunctionCodeDecodeName;
+        final String payloadFunctionCodeDecodeName  = WebsocketPlusProperties.payloadTopicDecodeName;
         final String payloadSequenceDecodeName      = WebsocketPlusProperties.payloadSequenceDecodeName;
 
         if (org.springframework.util.TypeUtils.isAssignable(TextMessage.class, message.getClass())) {
             final TextMessage textMessage = TypeUtils.cast(message, TextMessage.class, ParserConfig.getGlobalInstance());
             final WsInboundBeanSpecification wsInboundBeanSpecification = JSON.parseObject(textMessage.getPayload(), WebsocketPlusProperties.inboundBeanClazz);
             session.getAttributes().put(payloadSequenceDecodeName, wsInboundBeanSpecification.sequence());
-            session.getAttributes().put(payloadFunctionCodeDecodeName, wsInboundBeanSpecification.functionCode());
+            session.getAttributes().put(payloadTopicDecodeName, wsInboundBeanSpecification.topic());
         }
     }
 }
