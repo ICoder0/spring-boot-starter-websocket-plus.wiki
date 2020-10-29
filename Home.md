@@ -74,7 +74,7 @@ Websocket-plus示例
 @WebsocketMapping("/api/xxxx")
 public class WsxxxController {
 
-    @WebsocketMethodMapping("#inbound.code == 1001")
+    @WebsocketMethodMapping("#inbound.topic == 'xxx'")
     public WsOutboundBean<?> xxx(WebSocketSession session, @NotNull("arg0参数不可为空") Object arg0, @Notblank("arg1参数不可为空") String arg1) {
         log.info("xxx arg0#{} arg1#{}", arg0, arg1);
         session.getAttributes().put("xxx", req.getXxx());
