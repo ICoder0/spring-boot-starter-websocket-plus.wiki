@@ -5,9 +5,9 @@ websocket-plus:
   spelVariableName: inbound
   inboundBeanClazz: com.icoder0.websocket.core.model.WsInboundBean
   outboundBeanClazz: com.icoder0.websocket.core.model.WsOutboundBean
-  inboundSpecification: {sequence:0, code:xxx, version:0, params:{}}
-  outboundSpecification: {sequence:0, code:xxx, message:{"action success"}, content:{}}
-  payloadFunctionCodeDecodeName: code
+  inboundSpecification: {sequence:0, topic:xxx, version:0, params:{}}
+  outboundSpecification: {sequence:0, topic:xxx, code:xxx, message:{"action success"}, content:{}}
+  payloadTopicDecodeName: code
   payloadParamsDecodeName: sequence
   payloadSequenceDecodeName: params
   maxBinaryMessageBufferSize: 10240
