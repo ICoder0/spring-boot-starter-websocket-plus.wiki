@@ -44,7 +44,7 @@ EXAMPLE:
 // @Size, @NotNull, @NotBlank, @Range, @Length, etc 声明的基本类型参数, 也会进行参数校验.
 
 @WebsocketMethodMapping("#inbound.topic == 'xxx'")
-public void xxx(WebSocketSession session, 
+public WsOutboundBean<?> xxx(WebSocketSession session, 
                    @WebsocketPayload(defaultValue="10") Integer pageSize, 
                    @WebsocketPayload(defaultValue="10") Integer pageNo,
                    @NotBlank @Size(min = 4, max = 6) String arg0,
