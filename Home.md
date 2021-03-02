@@ -1,4 +1,4 @@
-spring-boot-starter-websocket-plus基于spring-boot-starter-websocket依赖开发.
+`spring-boot-starter-websocket-plus`基于`spring-boot-starter-websocket`依赖开发.
 
 官方示例:
 ```java
@@ -68,7 +68,7 @@ public class WebSocketConfig implements WebSocketConfigurer {
 }
 ```
 
-Websocket-plus示例
+websocket-plus示例
 ```java
 @Slf4j
 @WebsocketMapping("/api/xxxx")
