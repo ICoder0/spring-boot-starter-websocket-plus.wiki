@@ -17,4 +17,5 @@ public class DefaultWsGlobalExceptionAdvice {
 ```
 
 如果用户有自己的需求定义新的Websocket全局异常捕捉统一处理入口类, 仅需声明类注解@WebsocketAdvice("扫描指定websocket路由的package").
+
 声明方法注解@WebsocketExceptionHandler(声明捕捉异常类型), 入参仅提供WebSocketSession和捕捉异常对象, 具体用法与SpringMvc提供的全局异常捕捉处理一致, 暂不赘述.
